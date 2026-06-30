@@ -1,0 +1,62 @@
+# Task 02 – Data Cleaning & Exploratory Data Analysis (EDA) on the Titanic Dataset
+
+## 📌 Objective
+
+The objective of this project is to clean and analyze the Titanic dataset by performing **Data Cleaning** and **Exploratory Data Analysis (EDA)**. The goal is to identify patterns, relationships, and key factors influencing passenger survival through statistical analysis and data visualization.
+
+## 🛠️ Tools & Technologies
+
+* Python
+* Pandas
+* NumPy
+* Matplotlib
+* Seaborn
+* Jupyter Notebook
+
+## 📊 Project Overview
+
+In this project, I:
+
+* Loaded and explored the Titanic dataset.
+* Cleaned the data by handling missing values and removing inconsistencies.
+* Performed Exploratory Data Analysis (EDA) to understand data distributions.
+* Analyzed relationships between passenger attributes and survival.
+* Created visualizations to identify trends and patterns.
+* Drew insights from the data using statistical analysis.
+
+## 📈 Key Findings
+
+* Female passengers had a significantly higher survival rate than male passengers.
+* First-class passengers were more likely to survive than passengers in lower classes.
+* Age and fare showed noticeable relationships with survival probability.
+* Data visualization helped uncover hidden patterns and correlations within the dataset.
+
+## 📚 Key Learnings
+
+* Importance of data cleaning before analysis.
+* Practical understanding of Exploratory Data Analysis (EDA).
+* Hands-on experience with Pandas, NumPy, Matplotlib, and Seaborn.
+* Improved skills in interpreting and communicating data insights.
+* Enhanced analytical and problem-solving abilities using real-world datasets.
+
+## 📂 Project Structure
+
+```text
+Task-02/
+├── Task02_Titanic_EDA.ipynb
+├── Titanic-Dataset.csv
+├── README.md
+└── output/
+    ├── survival_distribution.png
+    ├── age_distribution.png
+    ├── correlation_heatmap.png
+    └── other_visualizations.png
+```
+
+## 🚀 Outcome
+
+This project demonstrates the complete workflow of cleaning, exploring, and visualizing real-world data to generate meaningful insights. It highlights the importance of EDA in understanding datasets and preparing them for machine learning and advanced analytics.
+
+---
+
+**Internship:** SkillCraft Technology – Data Science Internship
